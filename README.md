@@ -47,4 +47,8 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->

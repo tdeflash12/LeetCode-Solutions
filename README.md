@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -19,6 +20,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -31,6 +33,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Tree
@@ -60,4 +63,12 @@
 |  |
 | ------- |
 | [2235-add-two-integers](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/2235-add-two-integers) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

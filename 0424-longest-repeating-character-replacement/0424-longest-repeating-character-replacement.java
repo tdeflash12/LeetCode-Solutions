@@ -3,13 +3,13 @@ class Solution {
 
     // Find the maximum frequency in the frequency array
     int find(int[] a) {
-        int maxc = -1;
+        int maximum = -1;
 
         for (int i = 0; i < 256; i++) {
-            maxc = Math.max(maxc, a[i]);
+            maximum = Math.max(maximum, a[i]);
         }
 
-        return maxc;
+        return maximum;
     }
 
     public int characterReplacement(String s, int k) {

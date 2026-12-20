@@ -52,6 +52,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1192-critical-connections-in-a-network](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/1192-critical-connections-in-a-network) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -93,4 +94,16 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
+## Graph Theory
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/1192-critical-connections-in-a-network) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->

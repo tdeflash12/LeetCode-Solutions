@@ -1,26 +1,38 @@
 
 class Solution {
-    public int findDuplicate(int[] nums) {
+    public int findDuplicate(int[] a) {
 
-        // Step 1: Initialize slow and fast pointers
-        int slow = nums[0];
-        int fast = nums[0];
+        // Initialize slow and fast pointers at index 0
+        int slow = 0;
+        int fast = 0;
 
-        // Step 2: Detect the cycle
-        do {
-            slow = nums[slow];          // Move 1 step
-            fast = nums[nums[fast]];    // Move 2 steps
-        } while (slow != fast);
+        // Step 1: Find the meeting point
+        while (true) {
 
-        // Step 3: Find the starting point of cycle
-        slow = nums[0];
+            // Slow moves one step
+            slow = a[slow];
 
-        while (slow != fast) {
-            slow = nums[slow];
-            fast = nums[fast];
+            // Fast moves two steps
+            fast = a[fast];
+            fast = a[fast];
+
+            // If both pointers meet, cycle is detected
+            if (slow == fast) {
+
+                // Step 2: Reset slow to starting index
+                slow = 0;
+
+                // Step 3: Find the starting point of cycle
+                while (slow != fast) {
+
+                    // Move both pointers one step
+                    slow = a[slow];
+                    fast = a[fast];
+                }
+
+                // Step 4: Return duplicate number
+                return slow;
+            }
         }
-
-        // Duplicate number is the cycle entrance
-        return slow;
     }
 }

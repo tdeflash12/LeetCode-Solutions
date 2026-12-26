@@ -3,14 +3,12 @@ class Solution {
         int maxEnding = 0, minEnding = 0;
         int maxSum = 0, minSum = 0;
 
-        for (int num : nums) {
-            // Maximum sum ending at the current index
-            maxEnding = Math.max(num, maxEnding + num);
+        for (int i = 0; i < nums.length; i++) {
+            int num = nums[i];
 
-            // Minimum sum ending at the current index
+            maxEnding = Math.max(num, maxEnding + num);
             minEnding = Math.min(num, minEnding + num);
 
-            // Update overall maximum and minimum
             maxSum = Math.max(maxSum, maxEnding);
             minSum = Math.min(minSum, minEnding);
         }

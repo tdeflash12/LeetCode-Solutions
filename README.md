@@ -20,6 +20,7 @@
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1480-running-sum-of-1d-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -110,6 +111,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |

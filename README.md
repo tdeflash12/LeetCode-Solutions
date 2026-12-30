@@ -9,6 +9,7 @@
 | [0016-3sum-closest](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0053-maximum-subarray](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/Tdeflash12/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
